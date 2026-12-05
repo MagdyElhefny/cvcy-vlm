@@ -1,0 +1,5 @@
+model: Qwen/Qwen3-VL-2B-Instruct
+batch: 8
+adapter: null
+confidence: token_prob   # token_prob | stated
+abstain_below: 0.99

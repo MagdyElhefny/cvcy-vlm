@@ -1,0 +1,1189 @@
+image_id,issue,evidence
+img_00004,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_00053,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_00110,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_00123,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_00204,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_00302,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_00448,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_00494,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_00590,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_00597,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_00807,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_00865,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_00922,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_01078,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_01177,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_01195,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_01204,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_01323,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_01324,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_01384,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_01715,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_01747,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_01956,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_02066,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_02282,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_02495,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_02519,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_02521,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_02611,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_02850,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_03106,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_03123,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_03196,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_03409,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_03496,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_03559,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_03594,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_03601,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_03615,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_03669,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_03692,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_03771,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_03823,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_03918,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_03961,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_04021,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_04133,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_04145,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_04178,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_04189,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_04274,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_04318,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_04330,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_04341,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_04356,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_04682,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_04745,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_04815,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_04858,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_04881,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_04919,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_05261,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_05291,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_05410,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_05451,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_05527,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_05631,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_05730,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_05742,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_05781,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_05998,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_06205,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_06372,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_06397,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_06482,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_06664,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_06917,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_06924,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_07219,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_07258,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_07309,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_07409,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_07489,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_07764,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_07769,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_07965,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_08182,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_08208,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_08227,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_08261,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_08284,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_08325,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_08350,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_08464,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_08470,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_08484,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_08526,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_08737,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_08768,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_08807,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_08824,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_08849,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_08917,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_09172,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_09250,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_09275,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_09311,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_09370,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_09627,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_09769,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_09790,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_09854,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_10405,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_10440,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_10472,specialist_outdated_species_name,specialist output 'Picoides pubescens' = 'Dryobates pubescens' in taxonomy.csv; counted wrong by fuse.py
+img_10625,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_10652,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_10656,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_10690,specialist_outdated_species_name,specialist output 'Accipiter cooperii' = 'Astur cooperii' in taxonomy.csv; counted wrong by fuse.py
+img_11028,specialist_outdated_species_name,specialist output 'Picoides villosus' = 'Leuconotopicus villosus' in taxonomy.csv; counted wrong by fuse.py
+img_00089,val_image_duplicated_in_train,A with img_07113 (pHash distance 2); A with img_07113 (DINOv2 sim 0.995)
+img_00108,val_image_duplicated_in_train,A with img_09793 (pHash distance 0); A with img_09793 (DINOv2 sim 0.996)
+img_00114,val_image_duplicated_in_train,A with img_05025 (pHash distance 0); A with img_05025 (DINOv2 sim 0.994)
+img_00154,val_image_duplicated_in_train,A with img_09745 (pHash distance 0); A with img_09745 (DINOv2 sim 0.996)
+img_00183,val_image_duplicated_in_train,A with img_03950 (pHash distance 2); A with img_03950 (DINOv2 sim 0.995); B with img_06314 (DINOv2 sim 0.836)
+img_00229,val_image_duplicated_in_train,A with img_00060 (pHash distance 0); A with img_00060 (DINOv2 sim 0.997)
+img_00257,val_image_duplicated_in_train,A with img_05161 (pHash distance 0); B with img_06985 (pHash distance 4); B with img_05907 (pHash distance 6); A with img_05161 (DINOv2 sim 0.985); B with img_06985 (DINOv2 sim 0.824); B with img_04192 (DINOv2 sim 0.809)
+img_00277,val_image_duplicated_in_train,A with img_00772 (pHash distance 2); A with img_00772 (DINOv2 sim 0.994)
+img_00438,val_image_duplicated_in_train,A with img_00843 (pHash distance 0); A with img_00843 (DINOv2 sim 0.995)
+img_00494,val_image_duplicated_in_train,A with img_08301 (pHash distance 0); A with img_08301 (DINOv2 sim 0.996); A with img_05450 (DINOv2 sim 0.948); B with img_10579 (DINOv2 sim 0.887)
+img_00582,val_image_duplicated_in_train,A with img_10457 (pHash distance 0); A with img_10457 (DINOv2 sim 0.993)
+img_00632,val_image_duplicated_in_train,A with img_08752 (pHash distance 0); A with img_08752 (DINOv2 sim 0.993); B with img_04063 (DINOv2 sim 0.918); B with img_05843 (DINOv2 sim 0.918)
+img_00749,val_image_duplicated_in_train,A with img_05099 (pHash distance 0); A with img_05099 (DINOv2 sim 0.995)
+img_00830,val_image_duplicated_in_train,A with img_03581 (pHash distance 0); A with img_03581 (DINOv2 sim 0.984)
+img_00831,val_image_duplicated_in_train,A with img_02511 (pHash distance 0); B with img_08838 (pHash distance 4); A with img_02511 (DINOv2 sim 0.965); B with img_08838 (DINOv2 sim 0.863); B with img_03809 (DINOv2 sim 0.826)
+img_00992,val_image_duplicated_in_train,A with img_06115 (pHash distance 0); A with img_06115 (DINOv2 sim 0.964)
+img_01024,val_image_duplicated_in_train,A with img_04899 (pHash distance 0); A with img_04899 (DINOv2 sim 0.994)
+img_01025,val_image_duplicated_in_train,A with img_07714 (pHash distance 0); A with img_07714 (DINOv2 sim 0.995)
+img_01105,val_image_duplicated_in_train,A with img_04383 (pHash distance 0); A with img_04383 (DINOv2 sim 0.992)
+img_01177,val_image_duplicated_in_train,A with img_05545 (pHash distance 0); A with img_05545 (DINOv2 sim 0.999)
+img_01179,val_image_duplicated_in_train,A with img_08508 (pHash distance 0); A with img_08508 (DINOv2 sim 0.996)
+img_01190,val_image_duplicated_in_train,A with img_09444 (pHash distance 0); A with img_09444 (DINOv2 sim 0.965)
+img_01237,val_image_duplicated_in_train,A with img_09161 (pHash distance 2); A with img_09161 (DINOv2 sim 0.980); A with img_08069 (DINOv2 sim 0.933)
+img_01269,val_image_duplicated_in_train,A with img_10520 (pHash distance 0); A with img_10520 (DINOv2 sim 0.998)
+img_01460,val_image_duplicated_in_train,A with img_01142 (pHash distance 0); A with img_01142 (DINOv2 sim 0.991); B with img_09100 (DINOv2 sim 0.888)
+img_01747,val_image_duplicated_in_train,A with img_03289 (pHash distance 0); A with img_03289 (DINOv2 sim 0.990)
+img_01749,val_image_duplicated_in_train,A with img_08151 (pHash distance 0); A with img_08151 (DINOv2 sim 0.987)
+img_01843,val_image_duplicated_in_train,A with img_09861 (pHash distance 0); A with img_09861 (DINOv2 sim 0.994)
+img_01845,val_image_duplicated_in_train,A with img_00419 (pHash distance 0); A with img_00419 (DINOv2 sim 0.993)
+img_01912,val_image_duplicated_in_train,A with img_02537 (pHash distance 0); A with img_02537 (DINOv2 sim 0.997)
+img_01927,val_image_duplicated_in_train,A with img_02334 (pHash distance 0); A with img_02334 (DINOv2 sim 0.997)
+img_01944,val_image_duplicated_in_train,A with img_04340 (pHash distance 0); A with img_04340 (DINOv2 sim 0.998)
+img_02148,val_image_duplicated_in_train,A with img_10692 (pHash distance 0); A with img_10692 (DINOv2 sim 0.992)
+img_02214,val_image_duplicated_in_train,A with img_01445 (pHash distance 0); A with img_01445 (DINOv2 sim 0.996)
+img_02275,val_image_duplicated_in_train,A with img_01350 (pHash distance 2); A with img_01350 (DINOv2 sim 0.997)
+img_02277,val_image_duplicated_in_train,A with img_01454 (pHash distance 0); A with img_01454 (DINOv2 sim 0.973)
+img_02426,val_image_duplicated_in_train,A with img_04763 (pHash distance 0); A with img_04763 (DINOv2 sim 0.993)
+img_02485,val_image_duplicated_in_train,A with img_04916 (pHash distance 0); A with img_04916 (DINOv2 sim 0.995)
+img_02515,val_image_duplicated_in_train,A with img_01301 (pHash distance 0); A with img_01301 (DINOv2 sim 0.983); A with img_01646 (DINOv2 sim 0.927)
+img_02546,val_image_duplicated_in_train,A with img_09456 (pHash distance 0); A with img_09456 (DINOv2 sim 0.993); A with img_05645 (DINOv2 sim 0.943); B with img_10368 (DINOv2 sim 0.823)
+img_02666,val_image_duplicated_in_train,A with img_05086 (pHash distance 0); A with img_05086 (DINOv2 sim 0.997); A with img_03364 (DINOv2 sim 0.929)
+img_02668,val_image_duplicated_in_train,A with img_05142 (pHash distance 0); A with img_05142 (DINOv2 sim 0.994)
+img_02758,val_image_duplicated_in_train,B with img_04874 (DINOv2 sim 0.925); B with img_07312 (DINOv2 sim 0.900); B with img_03386 (DINOv2 sim 0.875)
+img_02821,val_image_duplicated_in_train,A with img_01653 (pHash distance 0); A with img_01653 (DINOv2 sim 0.951)
+img_02835,val_image_duplicated_in_train,A with img_03197 (pHash distance 0); A with img_03197 (DINOv2 sim 0.996)
+img_02918,val_image_duplicated_in_train,A with img_03848 (pHash distance 0); A with img_03848 (DINOv2 sim 0.998); B with img_00097 (DINOv2 sim 0.843)
+img_02923,val_image_duplicated_in_train,A with img_05879 (pHash distance 0); A with img_05879 (DINOv2 sim 0.984)
+img_03128,val_image_duplicated_in_train,A with img_08527 (pHash distance 0); A with img_08527 (DINOv2 sim 0.991)
+img_03241,val_image_duplicated_in_train,A with img_00148 (pHash distance 0); A with img_00148 (DINOv2 sim 0.985)
+img_03306,val_image_duplicated_in_train,A with img_00819 (pHash distance 0); A with img_00819 (DINOv2 sim 0.988)
+img_03479,val_image_duplicated_in_train,A with img_01947 (pHash distance 0); A with img_01947 (DINOv2 sim 0.990)
+img_03601,val_image_duplicated_in_train,A with img_09647 (pHash distance 0); A with img_09647 (DINOv2 sim 0.980)
+img_03644,val_image_duplicated_in_train,A with img_09477 (pHash distance 0); A with img_09477 (DINOv2 sim 0.986)
+img_03688,val_image_duplicated_in_train,A with img_08497 (pHash distance 0); A with img_08497 (DINOv2 sim 0.992)
+img_03736,val_image_duplicated_in_train,A with img_07762 (pHash distance 0); A with img_07762 (DINOv2 sim 0.983)
+img_03841,val_image_duplicated_in_train,A with img_05269 (pHash distance 2); A with img_05269 (DINOv2 sim 0.990)
+img_03860,val_image_duplicated_in_train,B with img_07439 (DINOv2 sim 0.805); B with img_06952 (DINOv2 sim 0.802)
+img_03960,val_image_duplicated_in_train,A with img_00292 (pHash distance 0); A with img_00292 (DINOv2 sim 0.995)
+img_03961,val_image_duplicated_in_train,A with img_10670 (pHash distance 0); A with img_10670 (DINOv2 sim 0.996)
+img_03993,val_image_duplicated_in_train,B with img_02166 (DINOv2 sim 0.917)
+img_04021,val_image_duplicated_in_train,A with img_05240 (pHash distance 0); A with img_05240 (DINOv2 sim 0.988)
+img_04022,val_image_duplicated_in_train,A with img_10782 (pHash distance 0); A with img_10782 (DINOv2 sim 0.994); B with img_04739 (DINOv2 sim 0.865)
+img_04201,val_image_duplicated_in_train,A with img_09812 (pHash distance 0); A with img_09812 (DINOv2 sim 0.997)
+img_04205,val_image_duplicated_in_train,A with img_04549 (pHash distance 0); A with img_04549 (DINOv2 sim 0.991)
+img_04248,val_image_duplicated_in_train,A with img_05692 (pHash distance 0); A with img_05692 (DINOv2 sim 0.998); A with img_00070 (DINOv2 sim 0.973); A with img_07283 (DINOv2 sim 0.945)
+img_04341,val_image_duplicated_in_train,A with img_03480 (pHash distance 0); A with img_03480 (DINOv2 sim 0.997)
+img_04356,val_image_duplicated_in_train,A with img_06539 (pHash distance 0); A with img_06539 (DINOv2 sim 0.994)
+img_04363,val_image_duplicated_in_train,A with img_04278 (pHash distance 0); A with img_04278 (DINOv2 sim 0.995); B with img_06466 (DINOv2 sim 0.848)
+img_04388,val_image_duplicated_in_train,A with img_07139 (pHash distance 2); A with img_07139 (DINOv2 sim 0.988)
+img_04474,val_image_duplicated_in_train,A with img_06423 (pHash distance 0); A with img_06423 (DINOv2 sim 0.986)
+img_04509,val_image_duplicated_in_train,A with img_07386 (pHash distance 0); B with img_05615 (pHash distance 6); A with img_07386 (DINOv2 sim 0.991); B with img_05615 (DINOv2 sim 0.829)
+img_04588,val_image_duplicated_in_train,A with img_01108 (pHash distance 0); B with img_07886 (pHash distance 4); B with img_03489 (pHash distance 4); A with img_01108 (DINOv2 sim 0.979)
+img_04643,val_image_duplicated_in_train,A with img_04049 (pHash distance 0); A with img_04049 (DINOv2 sim 0.998)
+img_04815,val_image_duplicated_in_train,A with img_02601 (pHash distance 0); A with img_02601 (DINOv2 sim 0.997)
+img_04851,val_image_duplicated_in_train,A with img_03176 (pHash distance 0); A with img_03176 (DINOv2 sim 0.992)
+img_04857,val_image_duplicated_in_train,A with img_06516 (pHash distance 0); A with img_06516 (DINOv2 sim 0.974); A with img_10925 (DINOv2 sim 0.884)
+img_04875,val_image_duplicated_in_train,A with img_06378 (pHash distance 0); A with img_06378 (DINOv2 sim 0.988); B with img_10155 (DINOv2 sim 0.880); B with img_07210 (DINOv2 sim 0.856)
+img_04900,val_image_duplicated_in_train,A with img_04711 (pHash distance 0); A with img_04711 (DINOv2 sim 0.996)
+img_04947,val_image_duplicated_in_train,A with img_09352 (pHash distance 0); A with img_00165 (pHash distance 2); A with img_09352 (DINOv2 sim 0.996); A with img_09600 (DINOv2 sim 0.943); B with img_00165 (DINOv2 sim 0.891)
+img_04957,val_image_duplicated_in_train,B with img_02166 (DINOv2 sim 0.829)
+img_05135,val_image_duplicated_in_train,A with img_01469 (pHash distance 0); A with img_01469 (DINOv2 sim 0.994)
+img_05163,val_image_duplicated_in_train,A with img_09678 (pHash distance 0); A with img_09678 (DINOv2 sim 0.996)
+img_05186,val_image_duplicated_in_train,A with img_07255 (pHash distance 2); A with img_07255 (DINOv2 sim 0.989)
+img_05515,val_image_duplicated_in_train,A with img_07731 (pHash distance 2); A with img_07731 (DINOv2 sim 0.991); B with img_10968 (DINOv2 sim 0.830)
+img_05543,val_image_duplicated_in_train,A with img_00207 (pHash distance 0); A with img_00207 (DINOv2 sim 0.993)
+img_05556,val_image_duplicated_in_train,A with img_07195 (pHash distance 0); A with img_07195 (DINOv2 sim 0.995); B with img_09653 (DINOv2 sim 0.900); B with img_10152 (DINOv2 sim 0.895)
+img_05572,val_image_duplicated_in_train,A with img_00073 (pHash distance 0); A with img_00073 (DINOv2 sim 0.999)
+img_05781,val_image_duplicated_in_train,A with img_07701 (pHash distance 0); A with img_07701 (DINOv2 sim 0.995); B with img_02685 (DINOv2 sim 0.890)
+img_05887,val_image_duplicated_in_train,A with img_00268 (pHash distance 0); A with img_00268 (DINOv2 sim 0.999)
+img_05995,val_image_duplicated_in_train,A with img_07665 (pHash distance 0); A with img_07665 (DINOv2 sim 0.990)
+img_06046,val_image_duplicated_in_train,A with img_02356 (pHash distance 0); A with img_02356 (DINOv2 sim 0.998)
+img_06164,val_image_duplicated_in_train,A with img_04685 (pHash distance 0); A with img_04685 (DINOv2 sim 0.997); B with img_06231 (DINOv2 sim 0.916); B with img_00581 (DINOv2 sim 0.823)
+img_06200,val_image_duplicated_in_train,A with img_05394 (pHash distance 0); A with img_05394 (DINOv2 sim 0.993)
+img_06365,val_image_duplicated_in_train,A with img_02627 (pHash distance 0); A with img_02627 (DINOv2 sim 0.995); B with img_02480 (DINOv2 sim 0.872); B with img_04316 (DINOv2 sim 0.847)
+img_06397,val_image_duplicated_in_train,A with img_04444 (pHash distance 0); A with img_04444 (DINOv2 sim 0.988)
+img_06462,val_image_duplicated_in_train,A with img_09026 (pHash distance 0); A with img_09026 (DINOv2 sim 0.987)
+img_06564,val_image_duplicated_in_train,A with img_01651 (pHash distance 2); A with img_01651 (DINOv2 sim 0.998)
+img_06704,val_image_duplicated_in_train,A with img_03326 (pHash distance 0); B with img_04923 (pHash distance 8); A with img_03326 (DINOv2 sim 0.990)
+img_06708,val_image_duplicated_in_train,A with img_07151 (pHash distance 0); A with img_07151 (DINOv2 sim 0.995)
+img_06732,val_image_duplicated_in_train,A with img_10578 (pHash distance 0); A with img_10578 (DINOv2 sim 0.993)
+img_06768,val_image_duplicated_in_train,A with img_04107 (pHash distance 0); A with img_04107 (DINOv2 sim 0.995)
+img_06784,val_image_duplicated_in_train,A with img_04159 (pHash distance 0); A with img_07878 (pHash distance 6); A with img_04159 (DINOv2 sim 0.986); A with img_04566 (DINOv2 sim 0.948); A with img_07878 (DINOv2 sim 0.857)
+img_06837,val_image_duplicated_in_train,A with img_06559 (pHash distance 0); A with img_06559 (DINOv2 sim 0.997)
+img_06846,val_image_duplicated_in_train,A with img_06497 (pHash distance 0); A with img_06497 (DINOv2 sim 0.998)
+img_06912,val_image_duplicated_in_train,A with img_08254 (pHash distance 0); A with img_08254 (DINOv2 sim 0.998)
+img_06936,val_image_duplicated_in_train,A with img_09048 (pHash distance 0); A with img_09048 (DINOv2 sim 0.985)
+img_06945,val_image_duplicated_in_train,A with img_08445 (pHash distance 0); A with img_08445 (DINOv2 sim 0.986)
+img_06988,val_image_duplicated_in_train,A with img_01838 (pHash distance 0); A with img_01838 (DINOv2 sim 0.997)
+img_07115,val_image_duplicated_in_train,B with img_04874 (pHash distance 6); B with img_07312 (DINOv2 sim 0.832); B with img_03386 (DINOv2 sim 0.803)
+img_07158,val_image_duplicated_in_train,A with img_08717 (pHash distance 0); A with img_08717 (DINOv2 sim 0.994)
+img_07216,val_image_duplicated_in_train,A with img_00874 (pHash distance 2); A with img_00874 (DINOv2 sim 0.988)
+img_07303,val_image_duplicated_in_train,A with img_06367 (pHash distance 0); A with img_06367 (DINOv2 sim 0.995)
+img_07405,val_image_duplicated_in_train,A with img_10818 (pHash distance 0); A with img_10818 (DINOv2 sim 0.981)
+img_07424,val_image_duplicated_in_train,A with img_07880 (pHash distance 0); A with img_07880 (DINOv2 sim 0.994); B with img_00800 (DINOv2 sim 0.867)
+img_07445,val_image_duplicated_in_train,B with img_05607 (DINOv2 sim 0.855); B with img_08581 (DINOv2 sim 0.852)
+img_07453,val_image_duplicated_in_train,A with img_09758 (pHash distance 2); B with img_06828 (pHash distance 8); A with img_09758 (DINOv2 sim 0.988); A with img_06828 (DINOv2 sim 0.938)
+img_07509,val_image_duplicated_in_train,A with img_05669 (pHash distance 0); A with img_05669 (DINOv2 sim 0.994)
+img_07742,val_image_duplicated_in_train,A with img_00375 (pHash distance 2); A with img_00375 (DINOv2 sim 0.995)
+img_07755,val_image_duplicated_in_train,B with img_04146 (DINOv2 sim 0.845); B with img_07439 (DINOv2 sim 0.819); B with img_06952 (DINOv2 sim 0.817)
+img_07801,val_image_duplicated_in_train,A with img_08551 (pHash distance 0); A with img_08551 (DINOv2 sim 0.996); A with img_03043 (DINOv2 sim 0.901)
+img_07884,val_image_duplicated_in_train,A with img_00793 (pHash distance 2); A with img_00793 (DINOv2 sim 0.997)
+img_07980,val_image_duplicated_in_train,A with img_00099 (pHash distance 0); A with img_00099 (DINOv2 sim 0.991)
+img_08125,val_image_duplicated_in_train,A with img_07711 (pHash distance 0); A with img_07711 (DINOv2 sim 0.996)
+img_08157,val_image_duplicated_in_train,A with img_01756 (pHash distance 0); A with img_01756 (DINOv2 sim 0.992); A with img_03516 (DINOv2 sim 0.915)
+img_08178,val_image_duplicated_in_train,A with img_05732 (pHash distance 0); A with img_05732 (DINOv2 sim 0.987); B with img_05271 (DINOv2 sim 0.819)
+img_08191,val_image_duplicated_in_train,A with img_00156 (pHash distance 0); A with img_00156 (DINOv2 sim 0.986)
+img_08271,val_image_duplicated_in_train,A with img_06280 (pHash distance 0); A with img_06280 (DINOv2 sim 0.978)
+img_08347,val_image_duplicated_in_train,A with img_03022 (pHash distance 0); A with img_03022 (DINOv2 sim 0.961)
+img_08520,val_image_duplicated_in_train,A with img_04724 (pHash distance 2); A with img_04724 (DINOv2 sim 0.994)
+img_08523,val_image_duplicated_in_train,A with img_08061 (pHash distance 0); A with img_08061 (DINOv2 sim 0.994)
+img_08526,val_image_duplicated_in_train,A with img_08713 (pHash distance 0); A with img_08713 (DINOv2 sim 0.987); A with img_09066 (DINOv2 sim 0.846)
+img_08540,val_image_duplicated_in_train,A with img_03527 (pHash distance 0); A with img_03527 (DINOv2 sim 0.998)
+img_08592,val_image_duplicated_in_train,A with img_08555 (pHash distance 0); A with img_08555 (DINOv2 sim 0.997); A with img_06313 (DINOv2 sim 0.930)
+img_08807,val_image_duplicated_in_train,A with img_00571 (pHash distance 0); A with img_00571 (DINOv2 sim 0.992)
+img_08897,val_image_duplicated_in_train,A with img_01226 (pHash distance 0); A with img_01226 (DINOv2 sim 0.996)
+img_08917,val_image_duplicated_in_train,A with img_02942 (pHash distance 0); A with img_02942 (DINOv2 sim 0.993)
+img_09036,val_image_duplicated_in_train,A with img_07865 (DINOv2 sim 0.996)
+img_09099,val_image_duplicated_in_train,A with img_00146 (pHash distance 0); A with img_00146 (DINOv2 sim 0.996); B with img_10239 (DINOv2 sim 0.880)
+img_09294,val_image_duplicated_in_train,B with img_06023 (DINOv2 sim 0.826)
+img_09311,val_image_duplicated_in_train,A with img_08989 (pHash distance 0); A with img_08989 (DINOv2 sim 0.994)
+img_09523,val_image_duplicated_in_train,A with img_09578 (pHash distance 0); A with img_09578 (DINOv2 sim 0.998)
+img_09545,val_image_duplicated_in_train,A with img_00090 (pHash distance 0); A with img_00090 (DINOv2 sim 0.997)
+img_09619,val_image_duplicated_in_train,A with img_01986 (pHash distance 2); A with img_01986 (DINOv2 sim 0.972)
+img_09860,val_image_duplicated_in_train,A with img_09014 (pHash distance 4); A with img_09014 (DINOv2 sim 0.983); A with img_02116 (DINOv2 sim 0.845)
+img_09891,val_image_duplicated_in_train,A with img_00785 (pHash distance 0); A with img_00785 (DINOv2 sim 0.998); A with img_05684 (DINOv2 sim 0.929); B with img_03609 (DINOv2 sim 0.917)
+img_09930,val_image_duplicated_in_train,A with img_00936 (pHash distance 0); A with img_00936 (DINOv2 sim 0.996)
+img_10055,val_image_duplicated_in_train,A with img_08110 (pHash distance 0); A with img_08110 (DINOv2 sim 0.995)
+img_10067,val_image_duplicated_in_train,A with img_04511 (pHash distance 2); A with img_04511 (DINOv2 sim 0.995)
+img_10237,val_image_duplicated_in_train,A with img_08554 (pHash distance 0); A with img_08554 (DINOv2 sim 0.995)
+img_10334,val_image_duplicated_in_train,A with img_04636 (pHash distance 0); A with img_04636 (DINOv2 sim 0.997)
+img_10352,val_image_duplicated_in_train,A with img_07499 (pHash distance 0); A with img_07499 (DINOv2 sim 0.998); B with img_05202 (DINOv2 sim 0.832)
+img_10373,val_image_duplicated_in_train,A with img_06150 (pHash distance 0); A with img_06150 (DINOv2 sim 0.989)
+img_10428,val_image_duplicated_in_train,A with img_05532 (pHash distance 0); A with img_05532 (DINOv2 sim 0.994)
+img_10442,val_image_duplicated_in_train,A with img_02038 (pHash distance 0); A with img_02038 (DINOv2 sim 0.997)
+img_10589,val_image_duplicated_in_train,A with img_03645 (pHash distance 0); A with img_03645 (DINOv2 sim 0.994)
+img_10753,val_image_duplicated_in_train,B with img_04146 (DINOv2 sim 0.894); B with img_06952 (DINOv2 sim 0.844)
+img_10939,val_image_duplicated_in_train,A with img_01917 (pHash distance 2); B with img_02690 (pHash distance 8); A with img_01917 (DINOv2 sim 0.995); B with img_02690 (DINOv2 sim 0.858)
+img_10947,val_image_duplicated_in_train,A with img_07433 (pHash distance 0); A with img_07433 (DINOv2 sim 0.996)
+img_11037,val_image_duplicated_in_train,A with img_02631 (pHash distance 0); A with img_02631 (DINOv2 sim 0.995)
+img_00004,val_observer_also_in_train,observer 7484 has 3 train images
+img_00062,val_observer_also_in_train,observer 21128 has 1 train images
+img_00069,val_observer_also_in_train,observer 27677 has 2 train images
+img_00089,val_observer_also_in_train,observer 25697 has 18 train images
+img_00098,val_observer_also_in_train,observer 10190 has 1 train images
+img_00108,val_observer_also_in_train,observer 8114 has 14 train images
+img_00113,val_observer_also_in_train,observer 11009 has 6 train images
+img_00114,val_observer_also_in_train,observer 7703 has 3 train images
+img_00119,val_observer_also_in_train,observer 24731 has 5 train images
+img_00130,val_observer_also_in_train,observer 28601 has 3 train images
+img_00134,val_observer_also_in_train,observer 23984 has 3 train images
+img_00136,val_observer_also_in_train,observer 25280 has 1 train images
+img_00140,val_observer_also_in_train,observer 13673 has 10 train images
+img_00154,val_observer_also_in_train,observer 25907 has 2 train images
+img_00177,val_observer_also_in_train,observer 29633 has 4 train images
+img_00183,val_observer_also_in_train,observer 12299 has 3 train images
+img_00229,val_observer_also_in_train,observer 32933 has 1 train images
+img_00249,val_observer_also_in_train,observer 28907 has 9 train images
+img_00254,val_observer_also_in_train,observer 28931 has 4 train images
+img_00257,val_observer_also_in_train,observer 15803 has 110 train images
+img_00277,val_observer_also_in_train,observer 11327 has 2 train images
+img_00291,val_observer_also_in_train,observer 12455 has 8 train images
+img_00302,val_observer_also_in_train,observer 23657 has 4 train images
+img_00332,val_observer_also_in_train,observer 7733 has 5 train images
+img_00336,val_observer_also_in_train,observer 20258 has 11 train images
+img_00337,val_observer_also_in_train,observer 22880 has 1 train images
+img_00340,val_observer_also_in_train,observer 27677 has 2 train images
+img_00350,val_observer_also_in_train,observer 5210 has 11 train images
+img_00357,val_observer_also_in_train,observer 11570 has 1 train images
+img_00365,val_observer_also_in_train,observer 7070 has 14 train images
+img_00384,val_observer_also_in_train,observer 25118 has 10 train images
+img_00437,val_observer_also_in_train,observer 22220 has 4 train images
+img_00438,val_observer_also_in_train,observer 24629 has 5 train images
+img_00448,val_observer_also_in_train,observer 32687 has 4 train images
+img_00494,val_observer_also_in_train,observer 18689 has 3 train images
+img_00532,val_observer_also_in_train,observer 5030 has 11 train images
+img_00565,val_observer_also_in_train,observer 8132 has 16 train images
+img_00582,val_observer_also_in_train,observer 18647 has 3 train images
+img_00594,val_observer_also_in_train,observer 8246 has 1 train images
+img_00607,val_observer_also_in_train,observer 17435 has 4 train images
+img_00632,val_observer_also_in_train,observer 26855 has 3 train images
+img_00668,val_observer_also_in_train,observer 14042 has 1 train images
+img_00680,val_observer_also_in_train,observer 22667 has 2 train images
+img_00681,val_observer_also_in_train,observer 33023 has 3 train images
+img_00692,val_observer_also_in_train,observer 11477 has 1 train images
+img_00717,val_observer_also_in_train,observer 6482 has 3 train images
+img_00749,val_observer_also_in_train,observer 5573 has 3 train images
+img_00807,val_observer_also_in_train,observer 18215 has 3 train images
+img_00821,val_observer_also_in_train,observer 25625 has 5 train images
+img_00830,val_observer_also_in_train,observer 10136 has 1 train images
+img_00831,val_observer_also_in_train,observer 7289 has 3 train images
+img_00848,val_observer_also_in_train,observer 32210 has 4 train images
+img_00867,val_observer_also_in_train,observer 5030 has 11 train images
+img_00982,val_observer_also_in_train,observer 16886 has 1 train images
+img_00992,val_observer_also_in_train,observer 31103 has 1 train images
+img_01002,val_observer_also_in_train,observer 28277 has 2 train images
+img_01024,val_observer_also_in_train,observer 26198 has 5 train images
+img_01025,val_observer_also_in_train,observer 21998 has 1 train images
+img_01053,val_observer_also_in_train,observer 25625 has 5 train images
+img_01105,val_observer_also_in_train,observer 16964 has 1 train images
+img_01177,val_observer_also_in_train,observer 28544 has 3 train images
+img_01179,val_observer_also_in_train,observer 20201 has 3 train images
+img_01190,val_observer_also_in_train,observer 31847 has 1 train images
+img_01237,val_observer_also_in_train,observer 17477 has 14 train images
+img_01264,val_observer_also_in_train,observer 29603 has 10 train images
+img_01269,val_observer_also_in_train,observer 25052 has 3 train images
+img_01310,val_observer_also_in_train,observer 31547 has 10 train images
+img_01316,val_observer_also_in_train,observer 7733 has 5 train images
+img_01384,val_observer_also_in_train,observer 13970 has 3 train images
+img_01394,val_observer_also_in_train,observer 22199 has 3 train images
+img_01396,val_observer_also_in_train,observer 28022 has 5 train images
+img_01429,val_observer_also_in_train,observer 15803 has 110 train images
+img_01460,val_observer_also_in_train,observer 8498 has 17 train images
+img_01466,val_observer_also_in_train,observer 15938 has 3 train images
+img_01470,val_observer_also_in_train,observer 6482 has 3 train images
+img_01488,val_observer_also_in_train,observer 15803 has 110 train images
+img_01509,val_observer_also_in_train,observer 9140 has 5 train images
+img_01530,val_observer_also_in_train,observer 32780 has 44 train images
+img_01536,val_observer_also_in_train,observer 32714 has 1 train images
+img_01556,val_observer_also_in_train,observer 13910 has 2 train images
+img_01557,val_observer_also_in_train,observer 15236 has 1 train images
+img_01647,val_observer_also_in_train,observer 8228 has 3 train images
+img_01654,val_observer_also_in_train,observer 15482 has 3 train images
+img_01665,val_observer_also_in_train,observer 27992 has 3 train images
+img_01678,val_observer_also_in_train,observer 13205 has 4 train images
+img_01747,val_observer_also_in_train,observer 20447 has 4 train images
+img_01749,val_observer_also_in_train,observer 8408 has 3 train images
+img_01773,val_observer_also_in_train,observer 10970 has 4 train images
+img_01792,val_observer_also_in_train,observer 14801 has 18 train images
+img_01794,val_observer_also_in_train,observer 15113 has 5 train images
+img_01821,val_observer_also_in_train,observer 32954 has 9 train images
+img_01843,val_observer_also_in_train,observer 14348 has 1 train images
+img_01845,val_observer_also_in_train,observer 26255 has 1 train images
+img_01850,val_observer_also_in_train,observer 6500 has 5 train images
+img_01868,val_observer_also_in_train,observer 16562 has 3 train images
+img_01872,val_observer_also_in_train,observer 32780 has 44 train images
+img_01901,val_observer_also_in_train,observer 16478 has 1 train images
+img_01912,val_observer_also_in_train,observer 13565 has 8 train images
+img_01914,val_observer_also_in_train,observer 15803 has 110 train images
+img_01927,val_observer_also_in_train,observer 23642 has 1 train images
+img_01939,val_observer_also_in_train,observer 13256 has 10 train images
+img_01944,val_observer_also_in_train,observer 9230 has 1 train images
+img_01958,val_observer_also_in_train,observer 29558 has 3 train images
+img_01971,val_observer_also_in_train,observer 15581 has 8 train images
+img_02017,val_observer_also_in_train,observer 29081 has 3 train images
+img_02076,val_observer_also_in_train,observer 14699 has 1 train images
+img_02121,val_observer_also_in_train,observer 26711 has 3 train images
+img_02148,val_observer_also_in_train,observer 15914 has 4 train images
+img_02151,val_observer_also_in_train,observer 16478 has 1 train images
+img_02152,val_observer_also_in_train,observer 5282 has 1 train images
+img_02161,val_observer_also_in_train,observer 30389 has 3 train images
+img_02168,val_observer_also_in_train,observer 12578 has 3 train images
+img_02214,val_observer_also_in_train,observer 32831 has 2 train images
+img_02275,val_observer_also_in_train,observer 22829 has 1 train images
+img_02277,val_observer_also_in_train,observer 30368 has 3 train images
+img_02281,val_observer_also_in_train,observer 32522 has 3 train images
+img_02282,val_observer_also_in_train,observer 7070 has 14 train images
+img_02332,val_observer_also_in_train,observer 15803 has 110 train images
+img_02340,val_observer_also_in_train,observer 32666 has 9 train images
+img_02343,val_observer_also_in_train,observer 8132 has 16 train images
+img_02347,val_observer_also_in_train,observer 5948 has 3 train images
+img_02348,val_observer_also_in_train,observer 26489 has 1 train images
+img_02359,val_observer_also_in_train,observer 25997 has 4 train images
+img_02378,val_observer_also_in_train,observer 10112 has 2 train images
+img_02426,val_observer_also_in_train,observer 25883 has 3 train images
+img_02428,val_observer_also_in_train,observer 10190 has 1 train images
+img_02481,val_observer_also_in_train,observer 31670 has 25 train images
+img_02485,val_observer_also_in_train,observer 6197 has 11 train images
+img_02495,val_observer_also_in_train,observer 7070 has 14 train images
+img_02504,val_observer_also_in_train,observer 18062 has 3 train images
+img_02515,val_observer_also_in_train,observer 14495 has 2 train images
+img_02516,val_observer_also_in_train,observer 14615 has 2 train images
+img_02522,val_observer_also_in_train,observer 15074 has 7 train images
+img_02546,val_observer_also_in_train,observer 10802 has 12 train images
+img_02565,val_observer_also_in_train,observer 14264 has 6 train images
+img_02597,val_observer_also_in_train,observer 32315 has 9 train images
+img_02666,val_observer_also_in_train,observer 12494 has 5 train images
+img_02668,val_observer_also_in_train,observer 8168 has 7 train images
+img_02676,val_observer_also_in_train,observer 18215 has 3 train images
+img_02706,val_observer_also_in_train,observer 13334 has 2 train images
+img_02714,val_observer_also_in_train,observer 25634 has 1 train images
+img_02723,val_observer_also_in_train,observer 31436 has 6 train images
+img_02758,val_observer_also_in_train,observer 12269 has 8 train images
+img_02773,val_observer_also_in_train,observer 17558 has 1 train images
+img_02792,val_observer_also_in_train,observer 15803 has 110 train images
+img_02801,val_observer_also_in_train,observer 12521 has 1 train images
+img_02821,val_observer_also_in_train,observer 28223 has 3 train images
+img_02835,val_observer_also_in_train,observer 23888 has 3 train images
+img_02848,val_observer_also_in_train,observer 6191 has 2 train images
+img_02850,val_observer_also_in_train,observer 27014 has 4 train images
+img_02864,val_observer_also_in_train,observer 8543 has 13 train images
+img_02882,val_observer_also_in_train,observer 32033 has 2 train images
+img_02905,val_observer_also_in_train,observer 25997 has 4 train images
+img_02918,val_observer_also_in_train,observer 30272 has 6 train images
+img_02923,val_observer_also_in_train,observer 9515 has 1 train images
+img_02938,val_observer_also_in_train,observer 12578 has 3 train images
+img_03069,val_observer_also_in_train,observer 11009 has 6 train images
+img_03078,val_observer_also_in_train,observer 32873 has 1 train images
+img_03082,val_observer_also_in_train,observer 11732 has 16 train images
+img_03086,val_observer_also_in_train,observer 17816 has 14 train images
+img_03106,val_observer_also_in_train,observer 26615 has 6 train images
+img_03117,val_observer_also_in_train,observer 16316 has 2 train images
+img_03128,val_observer_also_in_train,observer 29225 has 1 train images
+img_03183,val_observer_also_in_train,observer 21137 has 2 train images
+img_03191,val_observer_also_in_train,observer 12080 has 1 train images
+img_03193,val_observer_also_in_train,observer 32780 has 44 train images
+img_03215,val_observer_also_in_train,observer 26711 has 3 train images
+img_03241,val_observer_also_in_train,observer 21080 has 7 train images
+img_03277,val_observer_also_in_train,observer 22787 has 11 train images
+img_03306,val_observer_also_in_train,observer 17951 has 3 train images
+img_03388,val_observer_also_in_train,observer 16685 has 2 train images
+img_03397,val_observer_also_in_train,observer 32948 has 8 train images
+img_03448,val_observer_also_in_train,observer 23759 has 2 train images
+img_03451,val_observer_also_in_train,observer 31307 has 3 train images
+img_03453,val_observer_also_in_train,observer 28277 has 2 train images
+img_03460,val_observer_also_in_train,observer 15803 has 110 train images
+img_03466,val_observer_also_in_train,observer 21596 has 10 train images
+img_03468,val_observer_also_in_train,observer 10241 has 2 train images
+img_03470,val_observer_also_in_train,observer 30905 has 3 train images
+img_03479,val_observer_also_in_train,observer 30152 has 1 train images
+img_03496,val_observer_also_in_train,observer 5078 has 1 train images
+img_03500,val_observer_also_in_train,observer 16478 has 1 train images
+img_03502,val_observer_also_in_train,observer 5384 has 1 train images
+img_03533,val_observer_also_in_train,observer 18572 has 5 train images
+img_03540,val_observer_also_in_train,observer 20438 has 2 train images
+img_03543,val_observer_also_in_train,observer 31328 has 1 train images
+img_03553,val_observer_also_in_train,observer 12650 has 6 train images
+img_03559,val_observer_also_in_train,observer 13970 has 3 train images
+img_03601,val_observer_also_in_train,observer 26525 has 10 train images
+img_03615,val_observer_also_in_train,observer 16085 has 11 train images
+img_03621,val_observer_also_in_train,observer 32279 has 24 train images
+img_03644,val_observer_also_in_train,observer 29231 has 5 train images
+img_03688,val_observer_also_in_train,observer 28847 has 10 train images
+img_03692,val_observer_also_in_train,observer 15581 has 8 train images
+img_03712,val_observer_also_in_train,observer 14003 has 7 train images
+img_03723,val_observer_also_in_train,observer 10883 has 3 train images
+img_03736,val_observer_also_in_train,observer 16364 has 4 train images
+img_03754,val_observer_also_in_train,observer 29030 has 5 train images
+img_03811,val_observer_also_in_train,observer 20426 has 1 train images
+img_03816,val_observer_also_in_train,observer 10883 has 3 train images
+img_03834,val_observer_also_in_train,observer 25280 has 1 train images
+img_03841,val_observer_also_in_train,observer 19532 has 4 train images
+img_03844,val_observer_also_in_train,observer 17747 has 5 train images
+img_03860,val_observer_also_in_train,observer 11921 has 3 train images
+img_03870,val_observer_also_in_train,observer 29267 has 5 train images
+img_03880,val_observer_also_in_train,observer 10157 has 5 train images
+img_03907,val_observer_also_in_train,observer 14738 has 1 train images
+img_03918,val_observer_also_in_train,observer 26477 has 5 train images
+img_03958,val_observer_also_in_train,observer 24443 has 1 train images
+img_03960,val_observer_also_in_train,observer 9782 has 2 train images
+img_03961,val_observer_also_in_train,observer 6701 has 2 train images
+img_03969,val_observer_also_in_train,observer 26312 has 5 train images
+img_03990,val_observer_also_in_train,observer 22679 has 1 train images
+img_03993,val_observer_also_in_train,observer 31670 has 25 train images
+img_04021,val_observer_also_in_train,observer 32969 has 1 train images
+img_04022,val_observer_also_in_train,observer 25289 has 12 train images
+img_04026,val_observer_also_in_train,observer 24857 has 4 train images
+img_04037,val_observer_also_in_train,observer 17747 has 5 train images
+img_04067,val_observer_also_in_train,observer 13673 has 10 train images
+img_04102,val_observer_also_in_train,observer 17207 has 8 train images
+img_04111,val_observer_also_in_train,observer 14003 has 7 train images
+img_04126,val_observer_also_in_train,observer 15938 has 3 train images
+img_04134,val_observer_also_in_train,observer 7733 has 5 train images
+img_04152,val_observer_also_in_train,observer 13499 has 32 train images
+img_04162,val_observer_also_in_train,observer 12650 has 6 train images
+img_04201,val_observer_also_in_train,observer 23870 has 4 train images
+img_04202,val_observer_also_in_train,observer 29912 has 3 train images
+img_04205,val_observer_also_in_train,observer 23588 has 1 train images
+img_04228,val_observer_also_in_train,observer 20399 has 1 train images
+img_04248,val_observer_also_in_train,observer 32279 has 24 train images
+img_04268,val_observer_also_in_train,observer 26081 has 21 train images
+img_04271,val_observer_also_in_train,observer 27992 has 3 train images
+img_04287,val_observer_also_in_train,observer 8978 has 2 train images
+img_04314,val_observer_also_in_train,observer 32039 has 7 train images
+img_04330,val_observer_also_in_train,observer 7484 has 3 train images
+img_04341,val_observer_also_in_train,observer 16793 has 3 train images
+img_04345,val_observer_also_in_train,observer 11135 has 10 train images
+img_04356,val_observer_also_in_train,observer 27605 has 2 train images
+img_04363,val_observer_also_in_train,observer 9701 has 3 train images
+img_04381,val_observer_also_in_train,observer 18347 has 3 train images
+img_04386,val_observer_also_in_train,observer 12650 has 6 train images
+img_04388,val_observer_also_in_train,observer 25484 has 1 train images
+img_04389,val_observer_also_in_train,observer 9341 has 6 train images
+img_04402,val_observer_also_in_train,observer 12455 has 8 train images
+img_04404,val_observer_also_in_train,observer 32780 has 44 train images
+img_04416,val_observer_also_in_train,observer 30125 has 1 train images
+img_04453,val_observer_also_in_train,observer 32279 has 24 train images
+img_04474,val_observer_also_in_train,observer 15863 has 13 train images
+img_04509,val_observer_also_in_train,observer 13499 has 32 train images
+img_04527,val_observer_also_in_train,observer 10805 has 3 train images
+img_04562,val_observer_also_in_train,observer 18014 has 1 train images
+img_04565,val_observer_also_in_train,observer 27992 has 3 train images
+img_04585,val_observer_also_in_train,observer 21338 has 1 train images
+img_04588,val_observer_also_in_train,observer 15803 has 110 train images
+img_04624,val_observer_also_in_train,observer 27662 has 6 train images
+img_04643,val_observer_also_in_train,observer 32123 has 2 train images
+img_04730,val_observer_also_in_train,observer 26750 has 6 train images
+img_04742,val_observer_also_in_train,observer 30332 has 3 train images
+img_04766,val_observer_also_in_train,observer 16604 has 1 train images
+img_04803,val_observer_also_in_train,observer 32780 has 44 train images
+img_04815,val_observer_also_in_train,observer 26246 has 2 train images
+img_04817,val_observer_also_in_train,observer 6296 has 3 train images
+img_04827,val_observer_also_in_train,observer 22277 has 1 train images
+img_04832,val_observer_also_in_train,observer 22820 has 15 train images
+img_04840,val_observer_also_in_train,observer 27677 has 2 train images
+img_04851,val_observer_also_in_train,observer 14801 has 18 train images
+img_04854,val_observer_also_in_train,observer 22004 has 10 train images
+img_04857,val_observer_also_in_train,observer 6395 has 3 train images
+img_04858,val_observer_also_in_train,observer 10868 has 1 train images
+img_04864,val_observer_also_in_train,observer 32588 has 18 train images
+img_04875,val_observer_also_in_train,observer 27791 has 3 train images
+img_04885,val_observer_also_in_train,observer 25997 has 4 train images
+img_04893,val_observer_also_in_train,observer 18014 has 1 train images
+img_04900,val_observer_also_in_train,observer 6728 has 5 train images
+img_04919,val_observer_also_in_train,observer 17996 has 1 train images
+img_04928,val_observer_also_in_train,observer 17816 has 14 train images
+img_04929,val_observer_also_in_train,observer 5474 has 4 train images
+img_04937,val_observer_also_in_train,observer 17747 has 5 train images
+img_04947,val_observer_also_in_train,observer 23849 has 8 train images
+img_04954,val_observer_also_in_train,observer 29681 has 1 train images
+img_04957,val_observer_also_in_train,observer 31670 has 25 train images
+img_04984,val_observer_also_in_train,observer 17435 has 4 train images
+img_05002,val_observer_also_in_train,observer 16562 has 3 train images
+img_05005,val_observer_also_in_train,observer 27569 has 3 train images
+img_05040,val_observer_also_in_train,observer 22004 has 10 train images
+img_05056,val_observer_also_in_train,observer 5483 has 2 train images
+img_05060,val_observer_also_in_train,observer 27992 has 3 train images
+img_05075,val_observer_also_in_train,observer 16586 has 1 train images
+img_05135,val_observer_also_in_train,observer 7841 has 3 train images
+img_05158,val_observer_also_in_train,observer 15074 has 7 train images
+img_05163,val_observer_also_in_train,observer 28055 has 3 train images
+img_05178,val_observer_also_in_train,observer 13124 has 3 train images
+img_05186,val_observer_also_in_train,observer 18572 has 5 train images
+img_05206,val_observer_also_in_train,observer 13532 has 27 train images
+img_05243,val_observer_also_in_train,observer 27503 has 4 train images
+img_05283,val_observer_also_in_train,observer 26609 has 1 train images
+img_05291,val_observer_also_in_train,observer 25706 has 2 train images
+img_05300,val_observer_also_in_train,observer 7001 has 4 train images
+img_05360,val_observer_also_in_train,observer 10805 has 3 train images
+img_05387,val_observer_also_in_train,observer 16277 has 3 train images
+img_05408,val_observer_also_in_train,observer 8705 has 1 train images
+img_05448,val_observer_also_in_train,observer 13730 has 10 train images
+img_05486,val_observer_also_in_train,observer 25676 has 1 train images
+img_05515,val_observer_also_in_train,observer 23243 has 3 train images
+img_05520,val_observer_also_in_train,observer 27767 has 2 train images
+img_05543,val_observer_also_in_train,observer 8168 has 7 train images
+img_05556,val_observer_also_in_train,observer 18335 has 14 train images
+img_05572,val_observer_also_in_train,observer 22682 has 1 train images
+img_05578,val_observer_also_in_train,observer 14879 has 1 train images
+img_05586,val_observer_also_in_train,observer 10064 has 2 train images
+img_05602,val_observer_also_in_train,observer 13499 has 32 train images
+img_05634,val_observer_also_in_train,observer 16685 has 2 train images
+img_05635,val_observer_also_in_train,observer 29558 has 3 train images
+img_05636,val_observer_also_in_train,observer 24887 has 3 train images
+img_05646,val_observer_also_in_train,observer 5030 has 11 train images
+img_05647,val_observer_also_in_train,observer 32780 has 44 train images
+img_05652,val_observer_also_in_train,observer 25442 has 3 train images
+img_05653,val_observer_also_in_train,observer 29558 has 3 train images
+img_05662,val_observer_also_in_train,observer 26720 has 3 train images
+img_05666,val_observer_also_in_train,observer 13499 has 32 train images
+img_05693,val_observer_also_in_train,observer 10064 has 2 train images
+img_05700,val_observer_also_in_train,observer 6482 has 3 train images
+img_05730,val_observer_also_in_train,observer 23657 has 4 train images
+img_05742,val_observer_also_in_train,observer 21596 has 10 train images
+img_05752,val_observer_also_in_train,observer 10070 has 1 train images
+img_05781,val_observer_also_in_train,observer 8957 has 5 train images
+img_05810,val_observer_also_in_train,observer 10235 has 1 train images
+img_05829,val_observer_also_in_train,observer 14003 has 7 train images
+img_05859,val_observer_also_in_train,observer 30389 has 3 train images
+img_05887,val_observer_also_in_train,observer 32075 has 14 train images
+img_05888,val_observer_also_in_train,observer 23720 has 1 train images
+img_05919,val_observer_also_in_train,observer 6407 has 1 train images
+img_05946,val_observer_also_in_train,observer 5654 has 1 train images
+img_05985,val_observer_also_in_train,observer 24989 has 1 train images
+img_05995,val_observer_also_in_train,observer 16025 has 7 train images
+img_06020,val_observer_also_in_train,observer 6500 has 5 train images
+img_06044,val_observer_also_in_train,observer 14180 has 5 train images
+img_06046,val_observer_also_in_train,observer 22016 has 1 train images
+img_06049,val_observer_also_in_train,observer 21596 has 10 train images
+img_06110,val_observer_also_in_train,observer 25175 has 1 train images
+img_06149,val_observer_also_in_train,observer 32522 has 3 train images
+img_06164,val_observer_also_in_train,observer 17441 has 3 train images
+img_06181,val_observer_also_in_train,observer 18911 has 2 train images
+img_06200,val_observer_also_in_train,observer 31301 has 3 train images
+img_06205,val_observer_also_in_train,observer 33023 has 3 train images
+img_06207,val_observer_also_in_train,observer 32279 has 24 train images
+img_06229,val_observer_also_in_train,observer 7001 has 4 train images
+img_06234,val_observer_also_in_train,observer 29144 has 5 train images
+img_06294,val_observer_also_in_train,observer 27413 has 5 train images
+img_06311,val_observer_also_in_train,observer 22523 has 1 train images
+img_06336,val_observer_also_in_train,observer 32750 has 1 train images
+img_06343,val_observer_also_in_train,observer 15803 has 110 train images
+img_06358,val_observer_also_in_train,observer 21596 has 10 train images
+img_06365,val_observer_also_in_train,observer 25295 has 3 train images
+img_06397,val_observer_also_in_train,observer 17075 has 10 train images
+img_06412,val_observer_also_in_train,observer 12977 has 12 train images
+img_06416,val_observer_also_in_train,observer 10190 has 1 train images
+img_06452,val_observer_also_in_train,observer 27896 has 14 train images
+img_06462,val_observer_also_in_train,observer 10172 has 1 train images
+img_06488,val_observer_also_in_train,observer 15074 has 7 train images
+img_06543,val_observer_also_in_train,observer 7235 has 1 train images
+img_06547,val_observer_also_in_train,observer 24731 has 5 train images
+img_06564,val_observer_also_in_train,observer 23594 has 1 train images
+img_06641,val_observer_also_in_train,observer 20153 has 8 train images
+img_06642,val_observer_also_in_train,observer 10385 has 5 train images
+img_06667,val_observer_also_in_train,observer 33023 has 3 train images
+img_06673,val_observer_also_in_train,observer 29267 has 5 train images
+img_06704,val_observer_also_in_train,observer 8498 has 17 train images
+img_06708,val_observer_also_in_train,observer 6347 has 5 train images
+img_06732,val_observer_also_in_train,observer 12566 has 24 train images
+img_06758,val_observer_also_in_train,observer 32075 has 14 train images
+img_06761,val_observer_also_in_train,observer 12578 has 3 train images
+img_06768,val_observer_also_in_train,observer 26447 has 9 train images
+img_06784,val_observer_also_in_train,observer 30983 has 3 train images
+img_06809,val_observer_also_in_train,observer 27911 has 1 train images
+img_06822,val_observer_also_in_train,observer 8978 has 2 train images
+img_06836,val_observer_also_in_train,observer 29558 has 3 train images
+img_06837,val_observer_also_in_train,observer 18137 has 1 train images
+img_06846,val_observer_also_in_train,observer 30884 has 1 train images
+img_06862,val_observer_also_in_train,observer 5042 has 2 train images
+img_06871,val_observer_also_in_train,observer 21926 has 1 train images
+img_06895,val_observer_also_in_train,observer 27662 has 6 train images
+img_06910,val_observer_also_in_train,observer 18014 has 1 train images
+img_06912,val_observer_also_in_train,observer 25175 has 1 train images
+img_06924,val_observer_also_in_train,observer 21596 has 10 train images
+img_06927,val_observer_also_in_train,observer 6251 has 1 train images
+img_06932,val_observer_also_in_train,observer 19295 has 9 train images
+img_06936,val_observer_also_in_train,observer 32780 has 44 train images
+img_06945,val_observer_also_in_train,observer 22172 has 1 train images
+img_06968,val_observer_also_in_train,observer 13307 has 2 train images
+img_06988,val_observer_also_in_train,observer 28517 has 3 train images
+img_06994,val_observer_also_in_train,observer 9668 has 9 train images
+img_06996,val_observer_also_in_train,observer 32957 has 1 train images
+img_07027,val_observer_also_in_train,observer 15803 has 110 train images
+img_07037,val_observer_also_in_train,observer 15803 has 110 train images
+img_07038,val_observer_also_in_train,observer 30905 has 3 train images
+img_07047,val_observer_also_in_train,observer 28079 has 2 train images
+img_07057,val_observer_also_in_train,observer 13532 has 27 train images
+img_07115,val_observer_also_in_train,observer 12269 has 8 train images
+img_07147,val_observer_also_in_train,observer 7070 has 14 train images
+img_07158,val_observer_also_in_train,observer 26777 has 1 train images
+img_07216,val_observer_also_in_train,observer 31367 has 10 train images
+img_07219,val_observer_also_in_train,observer 22319 has 2 train images
+img_07247,val_observer_also_in_train,observer 26081 has 21 train images
+img_07259,val_observer_also_in_train,observer 29681 has 1 train images
+img_07263,val_observer_also_in_train,observer 16085 has 11 train images
+img_07298,val_observer_also_in_train,observer 24989 has 1 train images
+img_07303,val_observer_also_in_train,observer 17981 has 1 train images
+img_07309,val_observer_also_in_train,observer 29756 has 1 train images
+img_07405,val_observer_also_in_train,observer 27269 has 1 train images
+img_07420,val_observer_also_in_train,observer 27956 has 3 train images
+img_07424,val_observer_also_in_train,observer 5825 has 3 train images
+img_07436,val_observer_also_in_train,observer 26132 has 2 train images
+img_07438,val_observer_also_in_train,observer 15803 has 110 train images
+img_07445,val_observer_also_in_train,observer 15803 has 110 train images
+img_07453,val_observer_also_in_train,observer 23906 has 2 train images
+img_07485,val_observer_also_in_train,observer 29018 has 1 train images
+img_07489,val_observer_also_in_train,observer 20270 has 1 train images
+img_07495,val_observer_also_in_train,observer 29543 has 4 train images
+img_07509,val_observer_also_in_train,observer 23750 has 1 train images
+img_07511,val_observer_also_in_train,observer 31532 has 1 train images
+img_07522,val_observer_also_in_train,observer 31232 has 1 train images
+img_07558,val_observer_also_in_train,observer 22820 has 15 train images
+img_07572,val_observer_also_in_train,observer 15074 has 7 train images
+img_07591,val_observer_also_in_train,observer 25328 has 3 train images
+img_07597,val_observer_also_in_train,observer 7334 has 1 train images
+img_07603,val_observer_also_in_train,observer 28361 has 4 train images
+img_07622,val_observer_also_in_train,observer 5030 has 11 train images
+img_07623,val_observer_also_in_train,observer 12455 has 8 train images
+img_07635,val_observer_also_in_train,observer 6926 has 7 train images
+img_07666,val_observer_also_in_train,observer 25625 has 5 train images
+img_07716,val_observer_also_in_train,observer 17984 has 4 train images
+img_07726,val_observer_also_in_train,observer 13532 has 27 train images
+img_07733,val_observer_also_in_train,observer 28361 has 4 train images
+img_07742,val_observer_also_in_train,observer 24212 has 1 train images
+img_07755,val_observer_also_in_train,observer 11921 has 3 train images
+img_07764,val_observer_also_in_train,observer 21335 has 13 train images
+img_07769,val_observer_also_in_train,observer 17996 has 1 train images
+img_07787,val_observer_also_in_train,observer 13532 has 27 train images
+img_07793,val_observer_also_in_train,observer 25943 has 2 train images
+img_07801,val_observer_also_in_train,observer 16040 has 5 train images
+img_07805,val_observer_also_in_train,observer 26312 has 5 train images
+img_07846,val_observer_also_in_train,observer 17984 has 4 train images
+img_07864,val_observer_also_in_train,observer 32873 has 1 train images
+img_07876,val_observer_also_in_train,observer 27761 has 6 train images
+img_07884,val_observer_also_in_train,observer 17945 has 1 train images
+img_07891,val_observer_also_in_train,observer 25127 has 1 train images
+img_07916,val_observer_also_in_train,observer 13649 has 1 train images
+img_07937,val_observer_also_in_train,observer 17603 has 3 train images
+img_07950,val_observer_also_in_train,observer 10220 has 1 train images
+img_07980,val_observer_also_in_train,observer 24485 has 3 train images
+img_08000,val_observer_also_in_train,observer 23657 has 4 train images
+img_08017,val_observer_also_in_train,observer 6500 has 5 train images
+img_08043,val_observer_also_in_train,observer 28124 has 1 train images
+img_08045,val_observer_also_in_train,observer 8504 has 6 train images
+img_08124,val_observer_also_in_train,observer 28022 has 5 train images
+img_08125,val_observer_also_in_train,observer 28049 has 2 train images
+img_08157,val_observer_also_in_train,observer 29789 has 6 train images
+img_08173,val_observer_also_in_train,observer 18062 has 3 train images
+img_08178,val_observer_also_in_train,observer 21977 has 7 train images
+img_08191,val_observer_also_in_train,observer 23972 has 2 train images
+img_08197,val_observer_also_in_train,observer 27992 has 3 train images
+img_08205,val_observer_also_in_train,observer 15482 has 3 train images
+img_08271,val_observer_also_in_train,observer 27836 has 1 train images
+img_08284,val_observer_also_in_train,observer 27014 has 4 train images
+img_08287,val_observer_also_in_train,observer 23654 has 2 train images
+img_08325,val_observer_also_in_train,observer 7001 has 4 train images
+img_08337,val_observer_also_in_train,observer 6236 has 1 train images
+img_08347,val_observer_also_in_train,observer 15803 has 110 train images
+img_08350,val_observer_also_in_train,observer 22319 has 2 train images
+img_08370,val_observer_also_in_train,observer 12566 has 24 train images
+img_08383,val_observer_also_in_train,observer 15074 has 7 train images
+img_08409,val_observer_also_in_train,observer 16448 has 16 train images
+img_08422,val_observer_also_in_train,observer 7745 has 1 train images
+img_08424,val_observer_also_in_train,observer 14108 has 1 train images
+img_08442,val_observer_also_in_train,observer 8228 has 3 train images
+img_08464,val_observer_also_in_train,observer 15803 has 110 train images
+img_08472,val_observer_also_in_train,observer 22220 has 4 train images
+img_08480,val_observer_also_in_train,observer 15803 has 110 train images
+img_08485,val_observer_also_in_train,observer 24467 has 1 train images
+img_08520,val_observer_also_in_train,observer 20570 has 2 train images
+img_08523,val_observer_also_in_train,observer 16640 has 1 train images
+img_08526,val_observer_also_in_train,observer 26747 has 3 train images
+img_08536,val_observer_also_in_train,observer 31952 has 2 train images
+img_08540,val_observer_also_in_train,observer 27650 has 2 train images
+img_08546,val_observer_also_in_train,observer 20003 has 1 train images
+img_08560,val_observer_also_in_train,observer 18095 has 17 train images
+img_08588,val_observer_also_in_train,observer 20552 has 6 train images
+img_08592,val_observer_also_in_train,observer 14465 has 7 train images
+img_08611,val_observer_also_in_train,observer 12092 has 2 train images
+img_08614,val_observer_also_in_train,observer 26489 has 1 train images
+img_08665,val_observer_also_in_train,observer 11219 has 7 train images
+img_08698,val_observer_also_in_train,observer 18062 has 3 train images
+img_08699,val_observer_also_in_train,observer 26132 has 2 train images
+img_08737,val_observer_also_in_train,observer 31523 has 2 train images
+img_08766,val_observer_also_in_train,observer 11057 has 1 train images
+img_08807,val_observer_also_in_train,observer 20534 has 1 train images
+img_08810,val_observer_also_in_train,observer 28277 has 2 train images
+img_08824,val_observer_also_in_train,observer 13970 has 3 train images
+img_08849,val_observer_also_in_train,observer 26477 has 5 train images
+img_08875,val_observer_also_in_train,observer 33068 has 1 train images
+img_08878,val_observer_also_in_train,observer 16562 has 3 train images
+img_08882,val_observer_also_in_train,observer 17207 has 8 train images
+img_08883,val_observer_also_in_train,observer 27029 has 1 train images
+img_08897,val_observer_also_in_train,observer 6068 has 6 train images
+img_08900,val_observer_also_in_train,observer 32075 has 14 train images
+img_08916,val_observer_also_in_train,observer 9341 has 6 train images
+img_08917,val_observer_also_in_train,observer 28685 has 2 train images
+img_08920,val_observer_also_in_train,observer 21884 has 2 train images
+img_08956,val_observer_also_in_train,observer 14801 has 18 train images
+img_08960,val_observer_also_in_train,observer 31283 has 1 train images
+img_08973,val_observer_also_in_train,observer 10883 has 3 train images
+img_09025,val_observer_also_in_train,observer 32678 has 3 train images
+img_09036,val_observer_also_in_train,observer 30017 has 1 train images
+img_09052,val_observer_also_in_train,observer 5948 has 3 train images
+img_09063,val_observer_also_in_train,observer 12977 has 12 train images
+img_09064,val_observer_also_in_train,observer 15938 has 3 train images
+img_09082,val_observer_also_in_train,observer 14951 has 2 train images
+img_09089,val_observer_also_in_train,observer 5849 has 3 train images
+img_09099,val_observer_also_in_train,observer 33023 has 3 train images
+img_09136,val_observer_also_in_train,observer 17435 has 4 train images
+img_09159,val_observer_also_in_train,observer 9317 has 1 train images
+img_09163,val_observer_also_in_train,observer 32513 has 1 train images
+img_09172,val_observer_also_in_train,observer 9140 has 5 train images
+img_09194,val_observer_also_in_train,observer 11669 has 1 train images
+img_09231,val_observer_also_in_train,observer 29903 has 5 train images
+img_09250,val_observer_also_in_train,observer 31523 has 2 train images
+img_09261,val_observer_also_in_train,observer 30905 has 3 train images
+img_09276,val_observer_also_in_train,observer 15803 has 110 train images
+img_09294,val_observer_also_in_train,observer 8114 has 14 train images
+img_09307,val_observer_also_in_train,observer 10007 has 1 train images
+img_09311,val_observer_also_in_train,observer 27992 has 3 train images
+img_09314,val_observer_also_in_train,observer 15938 has 3 train images
+img_09362,val_observer_also_in_train,observer 22820 has 15 train images
+img_09369,val_observer_also_in_train,observer 12308 has 1 train images
+img_09403,val_observer_also_in_train,observer 9668 has 9 train images
+img_09481,val_observer_also_in_train,observer 7334 has 1 train images
+img_09516,val_observer_also_in_train,observer 21596 has 10 train images
+img_09518,val_observer_also_in_train,observer 15803 has 110 train images
+img_09523,val_observer_also_in_train,observer 6161 has 1 train images
+img_09545,val_observer_also_in_train,observer 8498 has 17 train images
+img_09555,val_observer_also_in_train,observer 18347 has 3 train images
+img_09569,val_observer_also_in_train,observer 26489 has 1 train images
+img_09585,val_observer_also_in_train,observer 16448 has 16 train images
+img_09592,val_observer_also_in_train,observer 26450 has 4 train images
+img_09614,val_observer_also_in_train,observer 24731 has 5 train images
+img_09619,val_observer_also_in_train,observer 27260 has 3 train images
+img_09624,val_observer_also_in_train,observer 27767 has 2 train images
+img_09636,val_observer_also_in_train,observer 8597 has 1 train images
+img_09679,val_observer_also_in_train,observer 9668 has 9 train images
+img_09700,val_observer_also_in_train,observer 30389 has 3 train images
+img_09724,val_observer_also_in_train,observer 5597 has 1 train images
+img_09740,val_observer_also_in_train,observer 26711 has 3 train images
+img_09860,val_observer_also_in_train,observer 8957 has 5 train images
+img_09891,val_observer_also_in_train,observer 15581 has 8 train images
+img_09899,val_observer_also_in_train,observer 11132 has 2 train images
+img_09920,val_observer_also_in_train,observer 11990 has 4 train images
+img_09921,val_observer_also_in_train,observer 16685 has 2 train images
+img_09930,val_observer_also_in_train,observer 21386 has 6 train images
+img_09945,val_observer_also_in_train,observer 13925 has 1 train images
+img_09956,val_observer_also_in_train,observer 16277 has 3 train images
+img_10002,val_observer_also_in_train,observer 29267 has 5 train images
+img_10018,val_observer_also_in_train,observer 23984 has 3 train images
+img_10055,val_observer_also_in_train,observer 8480 has 1 train images
+img_10067,val_observer_also_in_train,observer 27035 has 3 train images
+img_10079,val_observer_also_in_train,observer 31307 has 3 train images
+img_10086,val_observer_also_in_train,observer 13991 has 6 train images
+img_10197,val_observer_also_in_train,observer 26312 has 5 train images
+img_10225,val_observer_also_in_train,observer 31502 has 1 train images
+img_10236,val_observer_also_in_train,observer 14801 has 18 train images
+img_10237,val_observer_also_in_train,observer 5615 has 8 train images
+img_10244,val_observer_also_in_train,observer 22691 has 4 train images
+img_10312,val_observer_also_in_train,observer 23783 has 2 train images
+img_10325,val_observer_also_in_train,observer 12308 has 1 train images
+img_10334,val_observer_also_in_train,observer 10913 has 1 train images
+img_10345,val_observer_also_in_train,observer 18515 has 6 train images
+img_10348,val_observer_also_in_train,observer 12923 has 1 train images
+img_10352,val_observer_also_in_train,observer 22151 has 6 train images
+img_10355,val_observer_also_in_train,observer 30572 has 8 train images
+img_10373,val_observer_also_in_train,observer 12566 has 24 train images
+img_10395,val_observer_also_in_train,observer 22787 has 11 train images
+img_10403,val_observer_also_in_train,observer 15581 has 8 train images
+img_10428,val_observer_also_in_train,observer 25310 has 1 train images
+img_10432,val_observer_also_in_train,observer 26750 has 6 train images
+img_10442,val_observer_also_in_train,observer 17711 has 3 train images
+img_10467,val_observer_also_in_train,observer 13499 has 32 train images
+img_10478,val_observer_also_in_train,observer 26132 has 2 train images
+img_10491,val_observer_also_in_train,observer 21854 has 1 train images
+img_10493,val_observer_also_in_train,observer 17207 has 8 train images
+img_10549,val_observer_also_in_train,observer 32780 has 44 train images
+img_10569,val_observer_also_in_train,observer 20258 has 11 train images
+img_10573,val_observer_also_in_train,observer 13334 has 2 train images
+img_10589,val_observer_also_in_train,observer 12413 has 3 train images
+img_10620,val_observer_also_in_train,observer 29582 has 2 train images
+img_10626,val_observer_also_in_train,observer 13532 has 27 train images
+img_10642,val_observer_also_in_train,observer 23990 has 2 train images
+img_10652,val_observer_also_in_train,observer 27014 has 4 train images
+img_10690,val_observer_also_in_train,observer 25706 has 2 train images
+img_10717,val_observer_also_in_train,observer 22880 has 1 train images
+img_10753,val_observer_also_in_train,observer 11921 has 3 train images
+img_10756,val_observer_also_in_train,observer 8978 has 2 train images
+img_10783,val_observer_also_in_train,observer 29834 has 2 train images
+img_10790,val_observer_also_in_train,observer 29282 has 3 train images
+img_10813,val_observer_also_in_train,observer 10385 has 5 train images
+img_10860,val_observer_also_in_train,observer 31547 has 10 train images
+img_10867,val_observer_also_in_train,observer 25280 has 1 train images
+img_10877,val_observer_also_in_train,observer 27662 has 6 train images
+img_10881,val_observer_also_in_train,observer 32411 has 3 train images
+img_10905,val_observer_also_in_train,observer 6611 has 2 train images
+img_10913,val_observer_also_in_train,observer 6407 has 1 train images
+img_10939,val_observer_also_in_train,observer 11747 has 3 train images
+img_10940,val_observer_also_in_train,observer 15803 has 110 train images
+img_10947,val_observer_also_in_train,observer 26195 has 1 train images
+img_10948,val_observer_also_in_train,observer 16727 has 1 train images
+img_10963,val_observer_also_in_train,observer 32075 has 14 train images
+img_10965,val_observer_also_in_train,observer 6407 has 1 train images
+img_10990,val_observer_also_in_train,observer 13970 has 3 train images
+img_11010,val_observer_also_in_train,observer 21626 has 1 train images
+img_11015,val_observer_also_in_train,observer 20426 has 1 train images
+img_11037,val_observer_also_in_train,observer 30515 has 2 train images
+img_11046,val_observer_also_in_train,observer 11009 has 6 train images
+img_11065,val_observer_also_in_train,observer 10055 has 1 train images
+img_11108,val_observer_also_in_train,observer 22004 has 10 train images
+img_11115,val_observer_also_in_train,observer 27569 has 3 train images
+img_11130,val_observer_also_in_train,observer 26477 has 5 train images
+img_00060,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_00229; dropped from training
+img_00070,removed_by_split_near_duplicate_of_val_image,labelled_A_DINOv2_sim_0.973 with img_04248; dropped from training
+img_00073,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_05572; dropped from training
+img_00090,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_09545; dropped from training
+img_00097,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.843 with img_02918; dropped from training
+img_00099,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_07980; dropped from training
+img_00146,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_09099; dropped from training
+img_00148,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_03241; dropped from training
+img_00156,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_08191; dropped from training
+img_00165,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_2 with img_04947; dropped from training
+img_00207,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_05543; dropped from training
+img_00268,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_05887; dropped from training
+img_00292,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_03960; dropped from training
+img_00375,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_2 with img_07742; dropped from training
+img_00419,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_01845; dropped from training
+img_00571,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_08807; dropped from training
+img_00581,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.823 with img_06164; dropped from training
+img_00772,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_2 with img_00277; dropped from training
+img_00785,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_09891; dropped from training
+img_00793,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_2 with img_07884; dropped from training
+img_00800,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.867 with img_07424; dropped from training
+img_00819,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_03306; dropped from training
+img_00843,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_00438; dropped from training
+img_00874,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_2 with img_07216; dropped from training
+img_00936,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_09930; dropped from training
+img_01108,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_04588; dropped from training
+img_01142,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_01460; dropped from training
+img_01226,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_08897; dropped from training
+img_01301,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_02515; dropped from training
+img_01350,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_2 with img_02275; dropped from training
+img_01445,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_02214; dropped from training
+img_01454,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_02277; dropped from training
+img_01469,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_05135; dropped from training
+img_01646,removed_by_split_near_duplicate_of_val_image,labelled_A_DINOv2_sim_0.927 with img_02515; dropped from training
+img_01651,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_2 with img_06564; dropped from training
+img_01653,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_02821; dropped from training
+img_01756,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_08157; dropped from training
+img_01838,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_06988; dropped from training
+img_01917,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_2 with img_10939; dropped from training
+img_01947,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_03479; dropped from training
+img_01986,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_2 with img_09619; dropped from training
+img_02038,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_10442; dropped from training
+img_02116,removed_by_split_near_duplicate_of_val_image,labelled_A_DINOv2_sim_0.845 with img_09860; dropped from training
+img_02166,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.917 with img_03993; dropped from training
+img_02334,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_01927; dropped from training
+img_02356,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_06046; dropped from training
+img_02480,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.872 with img_06365; dropped from training
+img_02511,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_00831; dropped from training
+img_02537,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_01912; dropped from training
+img_02601,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_04815; dropped from training
+img_02627,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_06365; dropped from training
+img_02631,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_11037; dropped from training
+img_02685,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.890 with img_05781; dropped from training
+img_02690,removed_by_split_near_duplicate_of_val_image,labelled_B_pHash_distance_8 with img_10939; dropped from training
+img_02942,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_08917; dropped from training
+img_03022,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_08347; dropped from training
+img_03043,removed_by_split_near_duplicate_of_val_image,labelled_A_DINOv2_sim_0.901 with img_07801; dropped from training
+img_03176,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_04851; dropped from training
+img_03197,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_02835; dropped from training
+img_03289,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_01747; dropped from training
+img_03326,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_06704; dropped from training
+img_03364,removed_by_split_near_duplicate_of_val_image,labelled_A_DINOv2_sim_0.929 with img_02666; dropped from training
+img_03386,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.875 with img_02758; dropped from training
+img_03480,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_04341; dropped from training
+img_03489,removed_by_split_near_duplicate_of_val_image,labelled_B_pHash_distance_4 with img_04588; dropped from training
+img_03516,removed_by_split_near_duplicate_of_val_image,labelled_A_DINOv2_sim_0.915 with img_08157; dropped from training
+img_03527,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_08540; dropped from training
+img_03581,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_00830; dropped from training
+img_03609,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.917 with img_09891; dropped from training
+img_03645,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_10589; dropped from training
+img_03809,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.826 with img_00831; dropped from training
+img_03848,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_02918; dropped from training
+img_03950,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_2 with img_00183; dropped from training
+img_04049,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_04643; dropped from training
+img_04063,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.918 with img_00632; dropped from training
+img_04107,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_06768; dropped from training
+img_04146,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.894 with img_10753; dropped from training
+img_04159,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_06784; dropped from training
+img_04192,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.809 with img_00257; dropped from training
+img_04278,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_04363; dropped from training
+img_04316,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.847 with img_06365; dropped from training
+img_04340,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_01944; dropped from training
+img_04383,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_01105; dropped from training
+img_04444,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_06397; dropped from training
+img_04511,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_2 with img_10067; dropped from training
+img_04549,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_04205; dropped from training
+img_04566,removed_by_split_near_duplicate_of_val_image,labelled_A_DINOv2_sim_0.948 with img_06784; dropped from training
+img_04636,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_10334; dropped from training
+img_04685,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_06164; dropped from training
+img_04711,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_04900; dropped from training
+img_04724,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_2 with img_08520; dropped from training
+img_04739,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.865 with img_04022; dropped from training
+img_04763,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_02426; dropped from training
+img_04874,removed_by_split_near_duplicate_of_val_image,labelled_B_pHash_distance_6 with img_07115; dropped from training
+img_04899,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_01024; dropped from training
+img_04916,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_02485; dropped from training
+img_04923,removed_by_split_near_duplicate_of_val_image,labelled_B_pHash_distance_8 with img_06704; dropped from training
+img_05025,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_00114; dropped from training
+img_05086,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_02666; dropped from training
+img_05099,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_00749; dropped from training
+img_05142,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_02668; dropped from training
+img_05161,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_00257; dropped from training
+img_05202,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.832 with img_10352; dropped from training
+img_05240,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_04021; dropped from training
+img_05269,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_2 with img_03841; dropped from training
+img_05271,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.819 with img_08178; dropped from training
+img_05394,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_06200; dropped from training
+img_05450,removed_by_split_near_duplicate_of_val_image,labelled_A_DINOv2_sim_0.948 with img_00494; dropped from training
+img_05532,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_10428; dropped from training
+img_05545,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_01177; dropped from training
+img_05607,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.855 with img_07445; dropped from training
+img_05615,removed_by_split_near_duplicate_of_val_image,labelled_B_pHash_distance_6 with img_04509; dropped from training
+img_05645,removed_by_split_near_duplicate_of_val_image,labelled_A_DINOv2_sim_0.943 with img_02546; dropped from training
+img_05669,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_07509; dropped from training
+img_05684,removed_by_split_near_duplicate_of_val_image,labelled_A_DINOv2_sim_0.929 with img_09891; dropped from training
+img_05692,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_04248; dropped from training
+img_05732,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_08178; dropped from training
+img_05843,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.918 with img_00632; dropped from training
+img_05879,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_02923; dropped from training
+img_05907,removed_by_split_near_duplicate_of_val_image,labelled_B_pHash_distance_6 with img_00257; dropped from training
+img_06023,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.826 with img_09294; dropped from training
+img_06115,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_00992; dropped from training
+img_06150,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_10373; dropped from training
+img_06231,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.916 with img_06164; dropped from training
+img_06280,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_08271; dropped from training
+img_06313,removed_by_split_near_duplicate_of_val_image,labelled_A_DINOv2_sim_0.930 with img_08592; dropped from training
+img_06314,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.836 with img_00183; dropped from training
+img_06367,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_07303; dropped from training
+img_06378,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_04875; dropped from training
+img_06423,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_04474; dropped from training
+img_06466,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.848 with img_04363; dropped from training
+img_06497,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_06846; dropped from training
+img_06516,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_04857; dropped from training
+img_06539,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_04356; dropped from training
+img_06559,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_06837; dropped from training
+img_06828,removed_by_split_near_duplicate_of_val_image,labelled_B_pHash_distance_8 with img_07453; dropped from training
+img_06952,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.844 with img_10753; dropped from training
+img_06985,removed_by_split_near_duplicate_of_val_image,labelled_B_pHash_distance_4 with img_00257; dropped from training
+img_07113,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_2 with img_00089; dropped from training
+img_07139,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_2 with img_04388; dropped from training
+img_07151,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_06708; dropped from training
+img_07195,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_05556; dropped from training
+img_07210,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.856 with img_04875; dropped from training
+img_07255,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_2 with img_05186; dropped from training
+img_07283,removed_by_split_near_duplicate_of_val_image,labelled_A_DINOv2_sim_0.945 with img_04248; dropped from training
+img_07312,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.900 with img_02758; dropped from training
+img_07386,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_04509; dropped from training
+img_07433,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_10947; dropped from training
+img_07439,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.819 with img_07755; dropped from training
+img_07499,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_10352; dropped from training
+img_07665,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_05995; dropped from training
+img_07701,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_05781; dropped from training
+img_07711,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_08125; dropped from training
+img_07714,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_01025; dropped from training
+img_07731,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_2 with img_05515; dropped from training
+img_07762,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_03736; dropped from training
+img_07865,removed_by_split_near_duplicate_of_val_image,labelled_A_DINOv2_sim_0.996 with img_09036; dropped from training
+img_07878,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_6 with img_06784; dropped from training
+img_07880,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_07424; dropped from training
+img_07886,removed_by_split_near_duplicate_of_val_image,labelled_B_pHash_distance_4 with img_04588; dropped from training
+img_08061,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_08523; dropped from training
+img_08069,removed_by_split_near_duplicate_of_val_image,labelled_A_DINOv2_sim_0.933 with img_01237; dropped from training
+img_08110,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_10055; dropped from training
+img_08151,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_01749; dropped from training
+img_08254,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_06912; dropped from training
+img_08301,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_00494; dropped from training
+img_08445,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_06945; dropped from training
+img_08497,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_03688; dropped from training
+img_08508,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_01179; dropped from training
+img_08527,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_03128; dropped from training
+img_08551,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_07801; dropped from training
+img_08554,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_10237; dropped from training
+img_08555,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_08592; dropped from training
+img_08581,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.852 with img_07445; dropped from training
+img_08713,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_08526; dropped from training
+img_08717,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_07158; dropped from training
+img_08752,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_00632; dropped from training
+img_08838,removed_by_split_near_duplicate_of_val_image,labelled_B_pHash_distance_4 with img_00831; dropped from training
+img_08989,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_09311; dropped from training
+img_09014,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_4 with img_09860; dropped from training
+img_09026,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_06462; dropped from training
+img_09048,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_06936; dropped from training
+img_09066,removed_by_split_near_duplicate_of_val_image,labelled_A_DINOv2_sim_0.846 with img_08526; dropped from training
+img_09100,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.888 with img_01460; dropped from training
+img_09161,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_2 with img_01237; dropped from training
+img_09352,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_04947; dropped from training
+img_09444,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_01190; dropped from training
+img_09456,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_02546; dropped from training
+img_09477,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_03644; dropped from training
+img_09578,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_09523; dropped from training
+img_09600,removed_by_split_near_duplicate_of_val_image,labelled_A_DINOv2_sim_0.943 with img_04947; dropped from training
+img_09647,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_03601; dropped from training
+img_09653,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.900 with img_05556; dropped from training
+img_09678,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_05163; dropped from training
+img_09745,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_00154; dropped from training
+img_09758,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_2 with img_07453; dropped from training
+img_09793,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_00108; dropped from training
+img_09812,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_04201; dropped from training
+img_09861,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_01843; dropped from training
+img_10152,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.895 with img_05556; dropped from training
+img_10155,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.880 with img_04875; dropped from training
+img_10239,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.880 with img_09099; dropped from training
+img_10368,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.823 with img_02546; dropped from training
+img_10457,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_00582; dropped from training
+img_10520,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_01269; dropped from training
+img_10578,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_06732; dropped from training
+img_10579,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.887 with img_00494; dropped from training
+img_10670,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_03961; dropped from training
+img_10692,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_02148; dropped from training
+img_10782,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_04022; dropped from training
+img_10818,removed_by_split_near_duplicate_of_val_image,labelled_A_pHash_distance_0 with img_07405; dropped from training
+img_10925,removed_by_split_near_duplicate_of_val_image,labelled_A_DINOv2_sim_0.884 with img_04857; dropped from training
+img_10968,removed_by_split_near_duplicate_of_val_image,labelled_B_DINOv2_sim_0.830 with img_05515; dropped from training
+img_00033,bird_too_small_or_blurred,labelled 'hard' by eye (CLIP p_bird 0.000); removed from training
+img_09004,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.000); removed from training
+img_04115,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.000); removed from training
+img_06747,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.000); removed from training
+img_07216,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.000); kept in dev
+img_07482,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.001); removed from training
+img_08873,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.001); removed from training
+img_01136,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.001); removed from training
+img_08199,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.001); removed from training
+img_04574,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.001); removed from training
+img_02576,bird_too_small_or_blurred,labelled 'hard' by eye (CLIP p_bird 0.002); removed from training
+img_10293,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.002); removed from training
+img_02315,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.002); removed from training
+img_02252,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.002); removed from training
+img_04337,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.002); removed from training
+img_02249,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.002); removed from training
+img_02034,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.002); removed from training
+img_04321,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.003); removed from training
+img_09977,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.003); removed from training
+img_09365,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.003); removed from training
+img_05624,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.003); removed from training
+img_10160,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.004); removed from training
+img_05146,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.004); removed from training
+img_05590,bird_too_small_or_blurred,labelled 'hard' by eye (CLIP p_bird 0.004); removed from training
+img_01877,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.004); removed from training
+img_08410,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.004); removed from training
+img_05693,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.005); kept in test
+img_01070,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.005); removed from training
+img_02819,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.005); removed from training
+img_08209,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.006); removed from training
+img_10989,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.006); removed from training
+img_03277,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.006); kept in dev
+img_02016,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.007); removed from training
+img_06078,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.007); removed from training
+img_10395,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.007); kept in dev
+img_03094,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.007); removed from training
+img_07592,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.007); removed from training
+img_10798,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.008); removed from training
+img_06578,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.008); removed from training
+img_06700,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.009); removed from training
+img_00874,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.010); kept in out
+img_07144,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.010); removed from training
+img_07981,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.010); removed from training
+img_02651,bird_too_small_or_blurred,labelled 'hard' by eye (CLIP p_bird 0.011); removed from training
+img_06857,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.011); removed from training
+img_01763,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.011); removed from training
+img_03516,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.014); kept in out
+img_01756,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.016); kept in out
+img_05782,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.018); kept in test
+img_08157,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.019); kept in dev
+img_03742,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.019); removed from training
+img_02098,bird_too_small_or_blurred,labelled 'hard' by eye (CLIP p_bird 0.019); removed from training
+img_02447,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.019); removed from training
+img_03209,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.019); removed from training
+img_06124,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.021); removed from training
+img_05586,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.023); kept in test
+img_05250,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.024); removed from training
+img_00023,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.025); kept in test
+img_04052,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.028); removed from training
+img_08457,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.028); removed from training
+img_07838,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.030); removed from training
+img_09271,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.039); removed from training
+img_07209,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.040); removed from training
+img_10641,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.041); removed from training
+img_10681,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.042); removed from training
+img_06888,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.043); removed from training
+img_01286,bird_too_small_or_blurred,labelled 'hard' by eye (CLIP p_bird 0.050); kept in test
+img_08931,no_bird_in_photo,labelled 'none' by eye (CLIP p_bird 0.051); removed from training
+img_10811,bird_too_small_or_blurred,labelled 'hard' by eye (CLIP p_bird 0.054); removed from training
+img_00241,manual,"same photo as img_00750; shows a Blue Jay and a hidden Black-capped Chickadee, filed once per species; removed from training"
+img_00750,manual,"same photo as img_00241; shows a Blue Jay and a hidden Black-capped Chickadee, filed once per species; removed from training"

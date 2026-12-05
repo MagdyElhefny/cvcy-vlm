@@ -1,0 +1,23 @@
+img_a_image,img_b_image,sim,band,img_a_species,img_b_species,img_a_observer,img_b_observer,img_a_obs,img_b_obs,same_observer,same_species,same_date
+img_03993,img_04957,0.8689,0.85-0.90,Larus californicus,Larus californicus,31670,31670,186688,181291,True,True,True
+img_02481,img_03993,0.8664,0.85-0.90,Larus californicus,Larus californicus,31670,31670,179310,186688,True,True,False
+img_00302,img_03496,0.8567,0.85-0.90,Leuconotopicus villosus,Leuconotopicus villosus,23657,5078,149518,122050,False,True,False
+img_02152,img_08114,0.8378,0.80-0.85,Larus californicus,Larus smithsonianus,5282,6986,119488,170567,False,False,False
+img_00302,img_09172,0.835,0.80-0.85,Leuconotopicus villosus,Leuconotopicus villosus,23657,9140,149518,144926,False,True,False
+img_00680,img_06923,0.8345,0.80-0.85,Anas platyrhynchos,Anas platyrhynchos,22667,15704,140089,162475,False,True,False
+img_03448,img_10355,0.8331,0.80-0.85,Larus smithsonianus,Larus delawarensis,23759,30572,160200,122918,False,False,False
+img_03496,img_09172,0.8269,0.80-0.85,Leuconotopicus villosus,Leuconotopicus villosus,5078,9140,122050,144926,False,True,False
+img_02666,img_09194,0.8264,0.80-0.85,Passerculus sandwichensis,Passerculus sandwichensis,12494,11669,188837,104270,False,True,False
+img_08124,img_08540,0.826,0.80-0.85,Spinus tristis,Spinus tristis,28022,27650,172072,188648,False,True,False
+img_01119,img_07522,0.8221,0.80-0.85,Branta canadensis,Branta canadensis,10649,31232,186611,125186,False,True,False
+img_08766,img_10086,0.8175,0.80-0.85,Larus smithsonianus,Larus californicus,11057,13991,125165,104102,False,False,False
+img_02481,img_04957,0.8151,0.80-0.85,Larus californicus,Larus californicus,31670,31670,179310,181291,True,True,False
+img_00177,img_03000,0.8109,0.80-0.85,Larus californicus,Larus californicus,29633,7445,102142,111494,False,True,False
+img_02485,img_11065,0.8106,0.80-0.85,Larus smithsonianus,Larus californicus,6197,10055,189026,172653,False,False,False
+img_00231,img_05075,0.8087,0.80-0.85,Passerculus sandwichensis,Passerculus sandwichensis,5285,16586,173388,181963,False,True,True
+img_01757,img_08287,0.8076,0.80-0.85,Larus californicus,Larus californicus,18128,23654,118277,154943,False,True,False
+img_03771,img_04318,0.8065,0.80-0.85,Leuconotopicus villosus,Leuconotopicus villosus,26702,11078,111802,132137,False,True,False
+img_00467,img_08287,0.8039,0.80-0.85,Larus californicus,Larus californicus,16451,23654,173479,154943,False,True,False
+img_04111,img_05860,0.8029,0.80-0.85,Poecile atricapillus,Poecile atricapillus,14003,11159,102331,171960,False,True,False
+img_01396,img_08540,0.8023,0.80-0.85,Spinus tristis,Spinus tristis,28022,27650,172072,188648,False,True,False
+img_00448,img_10440,0.8014,0.80-0.85,Leuconotopicus villosus,Leuconotopicus villosus,32687,10388,103094,143897,False,True,False

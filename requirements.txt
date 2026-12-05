@@ -1,0 +1,15 @@
+# Versions used on Kaggle (T4) for training, prediction and the end-to-end test
+torch>=2.4
+transformers>=5.0        # Qwen3-VL needs a recent transformers (Kaggle run: 5.24.1)
+peft>=0.13               # Kaggle run: 0.22.0
+bitsandbytes>=0.45       # Kaggle run: 0.50.2
+accelerate
+pyyaml                   # vlm/config.yaml
+# analysis scripts (Tasks 1-2, CPU)
+pandas
+numpy
+pillow
+tqdm
+matplotlib
+imagehash                # pHash duplicate search (Task 2)
+torchvision              # DINOv2 preprocessing (Task 2)

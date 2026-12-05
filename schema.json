@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VLM species answer",
+  "type": "object",
+  "required": ["species", "confidence", "field_marks"],
+  "additionalProperties": false,
+  "properties": {
+    "species": {"type": "string", "description": "Scientific name from taxonomy.csv, or empty string for not sure"},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "field_marks": {"type": "array", "items": {"type": "string"}, "description": "Visible features that support the answer"}
+  }
+}
